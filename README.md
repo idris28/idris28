@@ -1,29 +1,23 @@
-### Hi, I'm Idris Patel👋
+<!-- 1. Animated header banner (capsule-render) --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Mohammadidrish%20(Idris)%20Patel&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20IBM%20%C2%B7%20ex-Oracle&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Mohammadidrish (Idris) Patel, Software Engineer at IBM, ex-Oracle" /> <!-- 2. Typing headline (readme-typing-svg) --> <p align="center"> <a href="https://github.com/idris28"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=620&lines=6%2B+years+of+enterprise+Java+at+IBM+%26+Oracle;Spring+Boot+REST+APIs+%C2%B7+React+frontends;Java+11+%E2%86%92+17+%E2%86%92+21+upgrades+across+10%2B+services;Building+LLM+agents+with+real+guardrails" alt="Typing headline" /> </a> </p> <!-- 3. Contact badges (shields.io) --> <p align="center"> <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a> <a href="mailto:patelidris64@gmail.com"><img src="https://img.shields.io/badge/Email-patelidris64%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <img src="https://img.shields.io/badge/Ahmedabad,_India-Open_to_relocation-2ea44f?style=for-the-badge" alt="Location" /> </p>
+👨‍💻 About me
 
-Software Engineer at **IBM** (previously **Oracle**) with 6+ years building enterprise
-applications: **Java & Spring Boot** on the backend, **React** on the frontend.
+Software Engineer at IBM (previously Oracle) with 6+ years building enterprise applications: Java & Spring Boot on the backend, React on the frontend.
 
-- 🏢 At IBM I work on the Engineering Lifecycle Management (ELM) platform: REST APIs in
-  Spring Boot, 50+ legacy JSP pages moved to React, and the platform's upgrade from
-  Java 11 → 17 → 21 and Spring 5 → 6 across 10+ services.
-- ⚙️ At Oracle I built the middleware for a self-service provisioning tool that cut
-  environment setup from about a week to 24–36 hours.
-- 🤖 Lately: LLM agents that are safe to put in front of real data.
+🏢 IBM: Engineering Lifecycle Management (ELM) platform. Spring Boot REST APIs, 50+ legacy JSP pages moved to React, and the platform's Java 11 → 17 → 21 / Spring 5 → 6 upgrade across 10+ services.
+⚙️ Oracle: middleware for a self-service provisioning tool that cut environment setup from about a week to 24–36 hours, plus reporting queries made about 60% faster.
+🤖 Now: LLM agents that are safe to put in front of real data.
 
-My day job is in private enterprise repos, so what's here are my own projects:
+My day job lives in private enterprise repos. What's here are my own projects. I use AI coding tools every day, and I review and test everything they produce.
 
-**[QueryWarden](https://github.com/idris28/query-warden-agent)**: ask a PostgreSQL database
-questions in plain English. Claude writes the SQL, and independent layers (SQL validation,
-a read-only DB role, column permissions, masking) keep it from leaking or changing data.
-Java 21 · PostgreSQL · MCP server · eval harness · Docker demo.
-
-**[job-search-agent](https://github.com/idris28/job-search-agent)**: reads career sites and
-job boards, scores postings against a resume and tracks applications in PostgreSQL.
-Python · Playwright · PostgreSQL.
-
-I use AI coding tools every day, and I review and test everything they produce.
-
-**Stack:** Java · Spring Boot · Spring Security · JPA/Hibernate · React · JavaScript ·
-PostgreSQL · Oracle DB · Docker · Python
-
-📫 [LinkedIn](YOUR_LINKEDIN_URL) · patelidris64@gmail.com ·
+🛠️ Tech stack
+<!-- 4. Skill icons (skillicons.dev) --> <p align="center"> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=java,spring,react,js,html,css,postgres,docker,maven,python,git,linux,idea&perline=13" alt="Tech stack icons" /> </a> </p> <p align="center"> <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" /> <img src="https://img.shields.io/badge/JPA_%2F_Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate" /> <img src="https://img.shields.io/badge/Oracle_DB-F80000?style=flat-square" alt="Oracle DB" /> <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/Claude_API-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" /> <img src="https://img.shields.io/badge/MCP-6E56CF?style=flat-square" alt="MCP" /> </p>
+🚀 Featured projects
+<!-- 5. Project showcase: screenshots straight from the project repos --> <table> <tr> <td width="50%" valign="top"> <a href="https://github.com/idris28/query-warden-agent"> <img src="https://raw.githubusercontent.com/idris28/query-warden-agent/main/docs/images/demo.png" alt="QueryWarden demo" /> </a> <h4><a href="https://github.com/idris28/query-warden-agent">🛡️ QueryWarden</a></h4> Ask a PostgreSQL database questions in plain English. Claude writes the SQL, and independent layers (SQL validation, a read-only DB role, column permissions, masking) stop it from leaking or changing data. <br/><br/> <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/MCP_server-6E56CF?style=flat-square" alt="MCP server" /> <img src="https://img.shields.io/badge/Eval_harness-555555?style=flat-square" alt="Eval harness" /> </td> <td width="50%" valign="top"> <a href="https://github.com/idris28/job-search-agent"> <img src="https://raw.githubusercontent.com/idris28/job-search-agent/main/screenshots/01-shortlist.png" alt="Job search agent shortlist screen" /> </a> <h4><a href="https://github.com/idris28/job-search-agent">🔎 Job Search Agent</a></h4> Reads career sites and job boards, scores postings against a resume with an LLM, and tracks the whole pipeline in PostgreSQL, with cost limits and a local web UI. <br/><br/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright" /> <img src="https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> </td> </tr> </table>
+📈 Impact at a glance
+	
+15+	REST APIs built at IBM with Spring Boot, Spring Security, JPA
+50+	legacy JSP pages migrated to reusable React components
+10+	services upgraded to Java 21 / Spring 6
+~60%	faster reporting queries at Oracle
+~1 week → 24–36 h	environment provisioning time, after my middleware
+<!-- 6. Footer wave --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%" alt="" />
