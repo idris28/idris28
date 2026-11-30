@@ -21,3 +21,8 @@ My day job lives in private enterprise repos. What's here are my own projects. I
 ~60%	faster reporting queries at Oracle
 ~1 week → 24–36 h	environment provisioning time, after my middleware
 <!-- 6. Footer wave --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%" alt="" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/idris28/idris28/output/github-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/idris28/idris28/output/github-snake.svg" />
+</picture>
